@@ -1,0 +1,77 @@
+[
+  {
+    "catalog_sku": "CAT-AUDIO-01",
+    "raw_product_name": "Earbuds Pro BT",
+    "raw_category": "Audio & Wearable / TWS",
+    "specs": {
+      "connectivity": "Bluetooth 5.3",
+      "battery_life_hours": 24,
+      "water_resistance": "IPX5",
+      "warranty_months": 12,
+      "color_options": [
+        "Matte Black",
+        "Pearl White"
+      ]
+    },
+    "active_periods": [
+      "2025-01",
+      "2026-12"
+    ]
+  },
+  {
+    "catalog_sku": "CAT-KEYB-02",
+    "raw_product_name": "Mech Keyboard TKL",
+    "raw_category": "Computer Peripherals / Keyboards",
+    "specs": {
+      "layout": "Tenkeyless (87 keys)",
+      "switch_type": "Tactile Brown",
+      "hot_swappable": true,
+      "warranty_months": 24,
+      "color_options": [
+        "Slate Grey",
+        "Retro Cream"
+      ]
+    },
+    "active_periods": [
+      "2025-01",
+      "2026-12"
+    ]
+  },
+  {
+    "catalog_sku": "CAT-HOME-03",
+    "raw_product_name": "Air Purifier Smart",
+    "raw_category": "Home & Appliances / Air Care",
+    "specs": {
+      "filter_type": "HEPA H13 + Activated Carbon",
+      "coverage_sqm": 45,
+      "noise_level_db": 28,
+      "warranty_months": 18,
+      "color_options": [
+        "Arctic White"
+      ]
+    },
+    "active_periods": [
+      "2025-01",
+      "2026-12"
+    ]
+  },
+  {
+    "catalog_sku": "CAT-OFFC-04",
+    "raw_product_name": "Ergonomic Chair",
+    "raw_category": "Office Furniture / Seating",
+    "specs": {
+      "lumbar_support": "Adjustable 3D Mesh",
+      "max_load_kg": 135,
+      "armrest": "4D Adjustable",
+      "warranty_months": 36,
+      "color_options": [
+        "Charcoal",
+        "Graphite"
+      ]
+    },
+    "active_periods": [
+      "2025-01",
+      "2026-12"
+    ]
+  }
+]

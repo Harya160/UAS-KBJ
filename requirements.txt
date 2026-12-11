@@ -1,0 +1,9 @@
+celery==5.4.0
+   kombu==5.4.0
+   flower==2.0.1
+   redis==5.0.8
+   pandas==2.2.2
+   sqlalchemy==2.0.32
+   psycopg2-binary==2.9.9
+   jupyter==1.0.0
+   matplotlib==3.9.2
