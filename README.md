@@ -1,7 +1,7 @@
 **Distributed Multimodal ETL Pipeline: E-Commerce & Product Review Aggregator**
 
 Tim Penyusun
-Harya Akbar Putra Ivansyah - 26051905033
+(Harya Akbar Putra Ivansyah - 26051905033)
 
 **Deskripsi & Arsitektur Sistem**
 
