@@ -4,6 +4,7 @@ Tim Penyusun
 Harya Akbar Putra Ivansyah - 26051905033
 
 **Deskripsi & Arsitektur Sistem**
+
 Sistem ini mengimplementasikan pipeline Extract–Transform–Load (ETL) terdistribusi untuk mengagregasi data e-commerce lintas struktur dalam rentang waktu 24 bulan (2025-01 s/d 2026-12):
 1. Extract (Multimodal): Pembacaan paralel tiga struktur data berbeda menggunakan Topic Exchange (ecommerce_topic_exchange):
    - data/sales_2025_2026.csv — Data transaksi penjualan numerik (tabular).
